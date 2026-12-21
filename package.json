@@ -1,0 +1,10 @@
+{
+  "name": "boss-job-agent",
+  "version": "0.1.0",
+  "description": "BOSS直聘求职 Agent Skill：按 JD 写话术、人看过再发、记台账、查回复",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "boss": "bin/boss.js" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test tests/*.test.js" }
+}

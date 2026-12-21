@@ -18,7 +18,7 @@
 npx skills add 73nuts/boss-job-agent
 ```
 
-然后在 Claude Code、Codex 或 Cursor 里说「帮我投 BOSS」。你只需要一个登录着 BOSS 的浏览器（ego lite 或 Chrome，见[安装](#安装)）。
+然后在 Claude Code、Codex 或 Cursor 里说「帮我投 BOSS」。你只需要一个登录着 BOSS 的浏览器，推荐 [ego lite](docs/ego-lite.md)：装好、登录，三步就能跑。
 
 ## 为什么不用群发脚本
 
@@ -70,7 +70,7 @@ npx skills add 73nuts/boss-job-agent
 
 | 浏览器 | 适用系统 | 说明 |
 |---|---|---|
-| [ego lite](https://lite.ego.app)（推荐） | macOS | 直接用你平时登录着 BOSS 的浏览器；自带 Node，不用另装 |
+| [ego lite](https://lite.ego.app)（推荐） | macOS（Windows 版是 beta，本项目未测） | 直接用你在 ego lite 里登录着的 BOSS；自带 Node，不用另装；agent 在单独的工作区里干活，不占你的标签页。三步配好见 [docs/ego-lite.md](docs/ego-lite.md) |
 | Chrome | 都可以 | 需要 Node 22 以上；按 [`src/drivers/chrome.js`](src/drivers/chrome.js) 开头的说明，用单独的配置目录启动 Chrome，然后在这个窗口里登录 BOSS |
 
 ## 用法
